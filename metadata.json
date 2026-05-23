@@ -1,0 +1,6 @@
+{
+  "name": "Duyu Zekası",
+  "description": "Gelişmiş çevrimdışı destek, donanım sensörleri (ışık, hareket) entegrasyonu ve Gemini AI analitiği barındıran akıllı yardımcı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
